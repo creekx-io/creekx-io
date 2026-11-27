@@ -8,4 +8,4 @@ never leaves your server.
 curl -fsSL https://creekx.io/get.sh | sudo bash
 ```
 
-[Website](https://creekx.io) · [Docs](https://creekx.io/docs/) · [Get started](https://github.com/creekx-io/creekx) · hello@creekx.io
+[Website](https://creekx.io) · [Docs](https://creekx.io/docs/) · [Get started](https://github.com/creekx-io/creekx-live-streaming-server) · hello@creekx.io
